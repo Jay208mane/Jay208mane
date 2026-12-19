@@ -2,7 +2,7 @@
 
 <!-- Replace this banner URL with your own banner image if you create one. -->
 <div align="center">
-  <img src="./banner.png" width="100%" alt="Jay Mane - MERN Stack Developer"/>(https://chatgpt.com/s/m_6b269852a3ac8191b31ee9c85a3ea840)
+  <img src="https://chatgpt.com/s/m_6b269852a3ac8191b31ee9c85a3ea840" width="100%" alt="Jay Mane - MERN Stack Developer"/>()
 </div>
 
 <a href="https://github.com/Jay208mane">
