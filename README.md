@@ -1,9 +1,8 @@
-
-
 <!-- Replace this banner URL with your own banner image if you create one. -->
 <div align="center">
   <img src="./banner.png" width="100%" alt="Jay Mane - MERN Stack Developer"/>
-</div>
+
+<br/>
 
 <a href="https://github.com/Jay208mane">
   <img src="https://img.shields.io/badge/GitHub-Jay208mane-00D9FF?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
@@ -56,20 +55,20 @@ Hi, I'm **Jay Mane**, a MERN Stack Developer who enjoys building modern web appl
   <tr>
     <td width="50%" valign="top">
 
-### [TalentX — Freelance Marketplace](https://github.com/Jay208mane/TalentX)
+### [School Management System](https://github.com/Jay208mane/School_Management_System)
 
-A freelance marketplace project designed to connect clients with student and fresher freelancers, with project workflows and AI-assisted features.
+A full-stack school management platform for Std 1st–10th with 4-role access (Admin, Clerk, Teacher, Parent), admissions, GR numbering, attendance, homework, AI-assisted question paper generation & checking, class rank calculation, and fee receipts.
 
-**Technologies:** React · Node.js · Express · MongoDB · Generative AI
+**Technologies:** Next.js · TypeScript · Tailwind CSS · PostgreSQL (Neon) · Prisma · Gemini API
 
     </td>
     <td width="50%" valign="top">
 
-### [Undercover — Multiplayer Game](https://github.com/Jay208mane/Undercover)
+### [Innovista Automation](https://github.com/Jay208mane/<innovista-repo-url>)
 
-A social-deduction party game project focused on multiplayer interaction and real-time gameplay.
+An automation-focused project built to streamline workflows, reduce repetitive manual tasks, and improve day-to-day operational efficiency.
 
-**Technologies:** React · TypeScript · Node.js · Express · Socket.IO
+**Technologies:** *(Update with your exact stack)*
 
     </td>
   </tr>
