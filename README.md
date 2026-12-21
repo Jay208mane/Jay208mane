@@ -52,8 +52,8 @@ Hi, I'm **Jay Mane**, a MERN Stack Developer who enjoys building modern web appl
 ## 🚀 Featured Projects
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
+<tr>
+<td width="50%" valign="top">
 
 ### [School Management System](https://github.com/Jay208mane/School_Management_System)
 
@@ -61,19 +61,18 @@ A full-stack school management platform for Std 1st–10th with 4-role access (A
 
 **Technologies:** Next.js · TypeScript · Tailwind CSS · PostgreSQL (Neon) · Prisma · Gemini API
 
-    </td>
-    <td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
-### [Innovista Automation](https://github.com/Jay208mane/<innovista-repo-url>)
+### [Innovista Automation](https://github.com/Jay208mane/Innovista_Automation)
 
 An automation-focused project built to streamline workflows, reduce repetitive manual tasks, and improve day-to-day operational efficiency.
 
-**Technologies:** *(Update with your exact stack)*
+**Technologies:** *(Replace with your exact stack)*
 
-    </td>
-  </tr>
+</td>
+</tr>
 </table>
-
 ### More projects
 
 - **VEDASTRA** — An AI-focused application project exploring conversational and intelligent features. *(Add its public repository link when available.)*
