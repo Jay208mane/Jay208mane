@@ -10,7 +10,9 @@
 <a href="https://www.linkedin.com/in/jay-mane-82497a294/">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
-
+<a href="https://jay-mane-portfolio-2003.onrender.com/">
+  <img src="https://img.shields.io/badge/Portfolio-Visit%20Site-234E3F?style=for-the-badge&logo=render&logoColor=white" alt="Portfolio"/>
+</a>
 ### Building useful web experiences, one project at a time.
 
 </div>
@@ -82,6 +84,7 @@ An automation-focused web application built with React.js, planned to integrate 
 - **Developer Portfolio** — A personal portfolio showcasing projects, web development skills, and contact information.
 
 ---
+- **[Developer Portfolio](https://jay-mane-portfolio-2003.onrender.com/)** — A personal portfolio showcasing projects, web development skills, and contact information.
 
 ## 📈 GitHub Overview
 
@@ -121,7 +124,9 @@ An automation-focused web application built with React.js, planned to integrate 
 <a href="https://github.com/Jay208mane">
   <img src="https://img.shields.io/badge/GitHub-Jay208mane-181717?style=for-the-badge&logo=github&logoColor=white" alt="Visit GitHub"/>
 </a>
-
+<a href="https://jay-mane-portfolio-2003.onrender.com/">
+  <img src="https://img.shields.io/badge/Portfolio-Jay%20Mane-234E3F?style=for-the-badge&logo=render&logoColor=white" alt="Visit Portfolio"/>
+</a>
 <br/><br/>
 
 **Thanks for visiting my profile!**
